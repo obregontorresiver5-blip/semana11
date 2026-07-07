@@ -1,0 +1,6 @@
+La interfaz tendría una sección para crear una nueva causa comunitaria con título, descripción y fecha.
+También incluiría una vista de causas disponibles donde se muestran todas las publicadas.
+Cada causa tendría un botón para apoyar y un contador de apoyos.
+Solo los usuarios autenticados podrían crear causas o apoyar.
+La interfaz sería simple, con menú claro y formularios fáciles de usar.
+El objetivo es que cualquier persona de la comunidad pueda participar sin complicaciones.
